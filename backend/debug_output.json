@@ -1,0 +1,20 @@
+{
+  "invoice_number": "F0P7Y02017-00242218",
+  "date": "2016-06-10",
+  "vendor_name": "Flipkart",
+  "total_amount": 16599.0,
+  "tax_amount": 865.35,
+  "subtotal": 15733.65,
+  "currency": "INR",
+  "conversion_rate": 1.0,
+  "original_total_amount": 0.0,
+  "line_items": [
+    {
+      "description": "Smartwatches FSN: SMWEF36JCZJJ4AMB Motorola Moto 360 2nd Gen (46 mm) for Men Cognac Smartwatch",
+      "quantity": 1.0,
+      "unit_price": 15733.65,
+      "tax_amount": 865.35,
+      "total_price": 16599.0
+    }
+  ]
+}

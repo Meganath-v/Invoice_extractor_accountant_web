@@ -1,0 +1,15 @@
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+python-dotenv
+pytesseract
+pdf2image
+Pillow
+Werkzeug
+dateparser
+sqlalchemy-serializer
+requests
+pypdf
+flask-limiter
+flask-talisman
+gunicorn

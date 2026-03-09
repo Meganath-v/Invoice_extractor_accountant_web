@@ -1,0 +1,45 @@
+Debugging File: healthverse-0000001-1771322882.pdf
+Path: D:\Hackwave\newhackwave\backend\uploads\healthverse-0000001-1771322882.pdf
+
+File exists. Extracting text...
+----------------------------------------
+RAW TEXT START
+Bill From:
+healthverse
+meganathv.23msc@kongu.edu
+Gandhi Nagar
+India
+ERODE, TAMILNADU
+638060
+Bill To:
+ 
+ 
+United States
+  
+ 
+Invoice Number:
+0000001
+Date:
+February 17, 2026
+Amount Due (USD)
+$415.00
+Description Rate Qty Line Total
+ 345.00 1 345.00
+  
+ 35.00 2 70.00
+  
+ 0 1 0.00
+  
+Subtotal 415.00
+Total 415.00
+Amount Due (USD) $415.00
+
+
+----------------------------------------
+
+Extracting Data...
+Vendor: healthverse
+Invoice Number: 0000001
+Date: 2026-02-17
+Total Amount: 37796.23
+Currency: INR
